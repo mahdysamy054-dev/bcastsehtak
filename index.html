@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>بودكاست AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Cairo', 'sans-serif'],
+            },
+            colors: {
+              cashmere: '#f4e7e4',
+              coffee: {
+                50: '#fdf8f6',
+                100: '#f2e8e5',
+                200: '#eaddd7',
+                300: '#e0c1b3',
+                400: '#d2a594',
+                500: '#b97a63',
+                600: '#9a5b4a',
+                700: '#7f4538',
+                800: '#693930',
+                900: '#57302a',
+                950: '#2f1915',
+              },
+              latte: {
+                50: '#fbfefb',
+                100: '#f7f6f2',
+                200: '#efece4',
+                300: '#e3dfd2',
+                400: '#d0c8b2',
+                500: '#b8ad8f',
+                600: '#9d9072',
+                700: '#7f735a',
+                800: '#685d4a',
+                900: '#564d3f',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+    <style>
+      body {
+        font-family: 'Cairo', sans-serif;
+        background: #f7f6f2; /* Latte-100 */
+      }
+      .dark body {
+        background: #2f1915; /* Coffee-950 */
+      }
+      /* Coffee Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #d0c8b2; /* Latte-400 */
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #b97a63; /* Coffee-500 */
+      }
+      .dark ::-webkit-scrollbar-thumb {
+        background: #693930;
+      }
+      
+      /* No Scrollbar Utility */
+      .no-scrollbar::-webkit-scrollbar {
+          display: none;
+      }
+      .no-scrollbar {
+          -ms-overflow-style: none;  /* IE and Edge */
+          scrollbar-width: none;  /* Firefox */
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-Dh9cpv9i.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
